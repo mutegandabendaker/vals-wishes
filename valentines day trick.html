@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Valentine’s Day ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #ff7eb3;
+
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            max-width: 400px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin-bottom: 25px;
+        }
+
+        button {
+            background: white;
+            color: #ff4f81;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1em;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .heart {
+            font-size: 3em;
+            animation: beat 1s infinite;
+            margin-top: 20px;
+        }
+
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Happy Valentine’s Day ❤️</h1>
+    <p>
+        To you Nicole ,<br>
+        thank you for being part of my life.
+    </p>
+
+    <button onclick="showLove()">Tap for Love 💕</button>
+
+    <div id="loveMessage" class="hidden">
+        <div class="heart">💖</div>
+        <p>
+            You are appreciated,<br>
+            cherished, and deeply loved.
+            you are that special someone who makes my heart skip a beat. <br>
+            I am grateful for every moment we share together, and I look forward to creating many more beautiful memories with you. <br>
+            Happy Valentine’s Day, my love! <br>
+        </p>
+    </div>
+</div>
+
+<script>
+    function showLove() {
+        document.getElementById("loveMessage").classList.remove("hidden");
+    }
+</script>
+
+</body>
+</html>
+`1
